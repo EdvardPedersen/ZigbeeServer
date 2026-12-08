@@ -1,0 +1,13 @@
+.{
+    .name = .ZigbeeServer,
+    .version = "0.0.0",
+    .fingerprint = 0x6a28d66a99d231e2, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
